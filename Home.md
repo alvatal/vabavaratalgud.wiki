@@ -1,1 +1,1 @@
-Welcome to the vabavaratalgud wiki!
+Tere tulemast vabavara talgute wiki'sse!
