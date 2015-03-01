@@ -1,0 +1,4 @@
+`sudo add-apt-repository -y ppa:libreoffice/ppa && sudo apt-get update && sudo apt-get -y dist-upgrade && sudo apt-get -y install libreoffice libreoffice-help-et libreoffice-l10n-et libreoffice-nlpsolver libreoffice-ogltrans libreoffice-presentation-minimizer libreoffice-report-builder libreoffice-style-galaxy libreoffice-templates && sudo apt-get -y remove libreoffice-style-tango && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+
+lõikepildid lisaks (maht ~730 MB):
+`sudo apt-get update && sudo apt-get -y dist-upgrade && sudo apt-get -y install openclipart-libreoffice openclipart2-libreoffice && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
