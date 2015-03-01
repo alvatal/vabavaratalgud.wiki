@@ -3,3 +3,5 @@ Otsida kas siis Tarkvarakeskuse või ka Synaptic'u vahendusel sõna _restricted_
 * **Lubuntu:** `sudo apt-get update && sudo apt-get -y install lubuntu-restricted-extras lubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 * **Ubuntu:** `sudo apt-get update && sudo apt-get -y install ubuntu-restricted-extras ubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 * **Xubuntu:** `sudo apt-get update && sudo apt-get -y install xubuntu-restricted-extras xubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+
+Vajadusel paigalda [Synaptic](https://github.com/alvatal/vabavaratalgud/wiki/Debiani-ja-Ubuntu-paketihaldur-Synaptic).
