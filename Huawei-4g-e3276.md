@@ -1,3 +1,5 @@
+See skript on mõeldud siis 4G modemiga Huawei E3276 ühenduse loomiseks.
+
 Allpool on toodud skript, mida siis võib lemmiktekstiredaktoriga salvestada huawei-4g-e3276.pl failina.  
 Käivitamiseks: sudo perl huawei-4g-e3276.pl
 
