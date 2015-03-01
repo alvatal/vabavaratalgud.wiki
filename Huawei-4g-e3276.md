@@ -18,6 +18,9 @@ Graafiliselt salasõna küsiv käivitamine:
 `StartupNotify=false`  
 `Terminal=false`  
 `Type=Application`
+* muuta see käivitatavaks: `chmod +x ~/.local/share/applications/start-huawei-4g-e3276.desktop`
+* nüüd saab sellele graafiliselt viidata ja lisada kiirkäivitusribale
+
 
 **Skript huawei-4g-e3276.pl**   
 
