@@ -1,6 +1,9 @@
 Allpool on toodud skript, mida siis võib lemmiktekstiredaktoriga salvestada huawei-4g-e3276.pl failina.  
 Käivitamiseks: sudo perl huawei-4g-e3276.pl
 
+Skript saadaval ka siin:  
+`wget http://pingviin.org/talgud/huawei-4g-e3276.pl && sudo perl huawei-4g-e3276.pl`
+
 Graafiliselt salasõna küsiv käivitamine:
 * ava lemmiktekstiredaktor (gedit, kate, nano, vi, pluma vms)
 * loo skript näiteks nimega ~/.local/share/start-huawei-4g-e3276.sh sisuga:  
