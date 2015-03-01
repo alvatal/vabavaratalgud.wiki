@@ -1,0 +1,1 @@
+* [ZTE MF823](http://pingviin.org/ftopic9660.html)
