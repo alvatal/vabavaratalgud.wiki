@@ -17,7 +17,9 @@ Graafiliselt salasõna küsiv käivitamine:
 `Icon=/usr/share/icons/gnome/48x48/devices/modem.png`  
 `StartupNotify=false`  
 `Terminal=false`  
-`Type=Application`  
+`Type=Application`
+
+**Skript huawei-4g-e3276.pl**   
 
 `#!/usr/bin/env perl`  
 `#`  
