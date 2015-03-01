@@ -1,4 +1,4 @@
-Paigaldame Google Hangout'i pistikprogrammi (_plugin_).  
+Paigaldame Google Hangout'i pistikprogrammi (_plugin_) veebilehitsejate jaoks.  
 Vaata, mis süsteem on: `uname -a` - kui näed muuhulgas x86_64 siis on 64-bit, vastasel juhul 32-bit.  
 Laadi alla: https://www.google.com/tools/dlpage/hangoutplugin/download.html  
 Paigalda:
