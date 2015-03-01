@@ -12,6 +12,7 @@ Testimiseks saab terminali kirjutada nii enne kui pärast graafikakaardi tarkvar
 * glxdemo
 * glxheads
 * glxinfo  
+
 Kes soovivad põhjalikumalt testida siis sobib [Phoronix Test Suite](http://www.phoronix-test-suite.com/)
 
 Lisainfo:
