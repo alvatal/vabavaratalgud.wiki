@@ -1,5 +1,5 @@
 * RIA soovitus loobuda vananenud tarkvarast - https://www.ria.ee/vananenud-tarkvara-kasutamine
-* 2014 lõppes MS Windows XP ja MSO 2003, 2017 lõpeb MS Windows Vista ja MSO 2007 tugi, teiste toodete kohta vaata:
+* 2014 lõppes MS Windows XP ja MSO 2003, 2017 lõpeb MS Windows Vista ja MSO 2007 tugi - keskmiselt iga 3 aasta järel lõpeb järjekordse MS Windowsi ja MS Office'i tugi. Teiste toodete kohta vaata:
  - otsing tootenime järgi - http://support.microsoft.com/lifecycle/search/
  - ülevaatlik leht http://support.microsoft.com/gp/lifeselect
 * senise riistvara edasikasutamise soov - ei pea ostma uut arvutit, et tasulise MS Windowsi uusimate versioonide nõuetega toime tulla
