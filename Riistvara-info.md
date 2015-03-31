@@ -29,10 +29,8 @@ Kasutamiseks tipi käsureale:
 **Lisaks sellised käsud:**  
 `lspci` - PCI-siini ja selle seadmete info  
 `lsusb` - USB-seadmete info  
-`lsdvd` - DVD sisu vaatamine  
 `lshw` - kogu riistvara info  
 `lshw-gtk` - graafiline liides lshw-le (ka lshw-gui)  
-`lshal` - kuumühendatud seadmete vaatamine (nt USB-mälupulgad vms)  
 `lsmod` - muutmällu laaditud kerneli moodulite ehk siis seadmete juhtprogrammide (ingl.k. '_driver_') vaatamine  
 `lsof` - avatud failide vaatamine (selle abil saab vaadata, mis programm mingit seadet kasutab)  
 `lspcmcia` - PCMCIA seadmete vaatamine  
