@@ -17,9 +17,7 @@ info pastebini kaudu terminalis, näiteks graafikakaardi kohta:
 http://www.nongnu.org/dmidecode/
 
 Paigaldamine Ubuntus:  
-`sudo apt-get update`  
-`sudo apt-get install dmidecode`  
-`sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`  
+`sudo apt-get update && sudo apt-get install dmidecode && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`  
 
 Kasutamiseks tipi käsureale:  
 `sudo dmidecode`  
