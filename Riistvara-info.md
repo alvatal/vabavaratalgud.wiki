@@ -27,19 +27,19 @@ Kasutamiseks tipi käsureale:
 `sudo biosdecode`
 
 **Lisaks sellised käsud:**  
-lspci - PCI-siini ja selle seadmete info  
-lsusb - USB-seadmete info  
-lsdvd - DVD sisu vaatamine  
-lshw - kogu riistvara info  
-lshw-gtk - graafiline liides lshw-le (ka lshw-gui)  
-lshal - kuumühendatud seadmete vaatamine (nt USB-mälupulgad vms)  
-lsmod - muutmällu laaditud kerneli moodulite ehk siis seadmete juhtprogrammide (ingl.k. 'driver') vaatamine  
-lsof - avatud failide vaatamine (selle abil saab vaadata, mis programm mingit seadet kasutab)  
-lspcmcia - PCMCIA seadmete vaatamine  
+`lspci` - PCI-siini ja selle seadmete info  
+`lsusb` - USB-seadmete info  
+`lsdvd` - DVD sisu vaatamine  
+`lshw` - kogu riistvara info  
+`lshw-gtk` - graafiline liides lshw-le (ka lshw-gui)  
+`lshal` - kuumühendatud seadmete vaatamine (nt USB-mälupulgad vms)  
+`lsmod` - muutmällu laaditud kerneli moodulite ehk siis seadmete juhtprogrammide (ingl.k. '_driver_') vaatamine  
+`lsof` - avatud failide vaatamine (selle abil saab vaadata, mis programm mingit seadet kasutab)  
+`lspcmcia` - PCMCIA seadmete vaatamine  
 
 
-cat /proc/cpuinfo - info protsessori kohta  
-cat /proc/devices - info seadmete kohta  
-cat /proc/meminfo - info muutmälu kohta  
-dmesg - alglaadimise teated (mida riistvarast ära tunti)  
-dmesg | grep VGA - filtreerime välja read, mis sisaldavad lühendit VGA (info graafikakaardi kohta)  
+`cat /proc/cpuinfo` - info protsessori kohta  
+`cat /proc/devices` - info seadmete kohta  
+`cat /proc/meminfo` - info muutmälu kohta  
+`dmesg` - alglaadimise teated (mida riistvarast ära tunti)  
+`dmesg | grep VGA` - filtreerime välja read, mis sisaldavad lühendit VGA (info graafikakaardi kohta)  
