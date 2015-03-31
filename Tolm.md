@@ -1,3 +1,3 @@
 Võib ette tulla, et inimene toob arvuti, mis on tolmune. Selle puhastamiseks suruõhu ostmine on tülikas. Mõistlik on näiteks väike kompressor võtta. Kuna talgujuhile antakse sooduskupong Bauhof'i siis siin ka viide kompressoritele - http://www.bauhof.ee/tooriistad-ja-tehnika/suruohutooriistad.html - valida sealt odavam - hinnad algavad ~70€.  
 Kompressoreid leiab veel näiteks https://www.knoke.ee/e-pood/ohktooriistad/kompressorid.html  
-Otsida näiteks Boxy, Graffity, Miny vms väiksemaid.
+Otsida näiteks (NuAir) Boxy, Graffity, Miny vms väiksemaid.
