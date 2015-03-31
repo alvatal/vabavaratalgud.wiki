@@ -1,6 +1,6 @@
 Palume paigaldada Linux järgmiselt:
 * swap = RAM (võiks olla ⩾4GB)
-* / umbes 10 GB (kui ruumi on ja soov lisatarkvara paigaldada siis ka rohkem)
+* / umbes 10 GB (kui ruumi on ja soov lisatarkvara paigaldada siis ka rohkem) - uuendamiste käigus hakkavad kernelid kogunema - seetõttu võiks ka rohkem ruumi anda
 * /home ülejäänud kettaosa  
 
 Oluline on `/home` eraldi kettaosale paigaldada, et pärast lihtsam oleks.  
