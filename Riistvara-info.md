@@ -1,5 +1,5 @@
 ### Ülevaade raudvarast graafiliselt  
-i-nex  (CPU-Z analoog Linuxile):  
+i-nex  ([CPU-Z](http://www.cpuid.com/softwares/cpu-z.html) analoog Linuxile):  
 `sudo add-apt-repository -y ppa:i-nex-development-team/stable && sudo apt-get update && sudo apt-get -y install i-nex && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 
 ### Terminalis
@@ -9,3 +9,37 @@ graafikakaardi kohta:
 
 info pastebini kaudu terminalis, näiteks graafikakaardi kohta:  
 `lspci -vnn | grep VGA | pastebinit`
+
+
+lugemist - http://www.webupd8.org/2011/07/how-to-get-hardware-information-in.html
+
+
+**dmidecode**  
+http://www.nongnu.org/dmidecode/
+
+Paigaldamine Ubuntus:  
+`sudo apt-get update`  
+`sudo apt-get install dmidecode`  
+`sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`  
+
+Kasutamiseks tipi käsureale:  
+`sudo dmidecode`  
+`sudo biosdecode`
+
+**Lisaks sellised käsud:**  
+lspci - PCI-siini ja selle seadmete info  
+lsusb - USB-seadmete info  
+lsdvd - DVD sisu vaatamine  
+lshw - kogu riistvara info  
+lshw-gtk - graafiline liides lshw-le (ka lshw-gui)  
+lshal - kuumühendatud seadmete vaatamine (nt USB-mälupulgad vms)  
+lsmod - muutmällu laaditud kerneli moodulite ehk siis seadmete juhtprogrammide (ingl.k. 'driver') vaatamine  
+lsof - avatud failide vaatamine (selle abil saab vaadata, mis programm mingit seadet kasutab)  
+lspcmcia - PCMCIA seadmete vaatamine  
+
+
+cat /proc/cpuinfo - info protsessori kohta  
+cat /proc/devices - info seadmete kohta  
+cat /proc/meminfo - info muutmälu kohta  
+dmesg - alglaadimise teated (mida riistvarast ära tunti)  
+dmesg | grep VGA - filtreerime välja read, mis sisaldavad lühendit VGA (info graafikakaardi kohta)  
