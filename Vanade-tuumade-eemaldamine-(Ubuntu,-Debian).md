@@ -27,7 +27,6 @@ Siis võib luua kausta _~/.local/share/applications/_ järgmised tekstifailid:
 `Exec=x-terminal-emulator -T "1.samm (vaba ruum)" -e sh ~/.skriptid/veendu-uue-kerneli-kasutuses.sh`  
 `Icon=engrampa`  
 `StartupNotify=false`  
-`Terminal=false`  
 `Type=Application`  
 `Comment=1.samm vaba ruumi tekitamisel veendumaks, et töötatakse uusima tuuma pealt`  
 
@@ -39,7 +38,6 @@ Siis võib luua kausta _~/.local/share/applications/_ järgmised tekstifailid:
 `Exec=x-terminal-emulator -T "2.samm (vaba ruum)" -e sh ~/.skriptid/eemalda-vanad-kernelid.sh`  
 `Icon=browse-webcam-effects`  
 `StartupNotify=false`  
-`Terminal=false`  
 `Type=Application`  
 `Comment=2.samm vaba ruumi tekitamisel veendumaks, et töötatakse uusima tuuma pealt`  
 
