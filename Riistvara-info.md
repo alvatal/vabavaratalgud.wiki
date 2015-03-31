@@ -33,6 +33,11 @@ Kasutamiseks tipi käsureale:
 `lsmod` - muutmällu laaditud kerneli moodulite ehk siis seadmete juhtprogrammide (ingl.k. '_driver_') vaatamine  
 `lsof` - avatud failide vaatamine (selle abil saab vaadata, mis programm mingit seadet kasutab)  
 `lspcmcia` - PCMCIA seadmete vaatamine  
+`lsblk` - info partitsioonide kohta    
+`lscpu` - info protsessori kohta  
+
+`lsb_release -a` - info operatsioonisüsteemi kohta
+
 **Nõuanne!** Tipi ls ja vajuta 2x kiirelt TAB'i ning näed, mis käske veel saadaval on.
 
 
