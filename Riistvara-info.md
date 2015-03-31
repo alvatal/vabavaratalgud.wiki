@@ -2,6 +2,8 @@
 i-nex Ubuntule ([CPU-Z](http://www.cpuid.com/softwares/cpu-z.html) analoog Linuxile):  
 `sudo add-apt-repository -y ppa:i-nex-development-team/stable && sudo add-apt-repository -y ppa:gambas-team/gambas3 && sudo apt-get update && sudo apt-get -y install i-nex && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`  
 
+lugemist - http://www.webupd8.org/2011/07/how-to-get-hardware-information-in.html
+
 ### Terminalis
 
 graafikakaardi kohta:  
@@ -9,9 +11,6 @@ graafikakaardi kohta:
 
 info pastebini kaudu terminalis, näiteks graafikakaardi kohta:  
 `lspci -vnn | grep VGA | pastebinit`
-
-
-lugemist - http://www.webupd8.org/2011/07/how-to-get-hardware-information-in.html
 
 
 **dmidecode**  
