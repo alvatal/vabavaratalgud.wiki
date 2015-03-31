@@ -1,6 +1,7 @@
 ### Ülevaade riistvarast graafiliselt  
 i-nex Ubuntule ([CPU-Z](http://www.cpuid.com/softwares/cpu-z.html) analoog Linuxile):  
 `sudo add-apt-repository -y ppa:i-nex-development-team/stable && sudo add-apt-repository -y ppa:gambas-team/gambas3 && sudo apt-get update && sudo apt-get -y install i-nex && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`  
+**NB!** Kuna i-nex sõltub uusimast [Gambas](http://gambas.sourceforge.net/en/main.html)'est siis lisatakse ka selle varamu.
 
 lugemist - http://www.webupd8.org/2011/07/how-to-get-hardware-information-in.html
 
