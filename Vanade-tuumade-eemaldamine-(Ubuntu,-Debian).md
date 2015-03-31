@@ -17,7 +17,8 @@ Siin võib tekitada ka näiteks skriptid ja öelda kasutajale, et kui selle käi
 `#!/bin/sh`  
 `dpkg -l 'linux-*' | sed '/^ii/!d;/'"$(uname -r | sed "s/\(.*\)-\([^0-9]\+\)/\1/")"'/d;s/^[^ ]* [^ ]* \([^ ]*\).*/\1/;/[0-9]/!d' | xargs sudo apt-get -y purge`
 
-Siis võib luua kausta ~/.local/share/applications/ järgmised tekstifailid  
+Siis võib luua kausta _~/.local/share/applications/_ järgmised tekstifailid:  
+
 **1samm.desktop**  
 `[Desktop Entry]`  
 `Encoding=UTF-8`  
