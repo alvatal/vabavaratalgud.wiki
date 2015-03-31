@@ -24,7 +24,7 @@ Kasutamiseks tipi käsureale:
 `sudo dmidecode`  
 `sudo biosdecode`
 
-**Lisaks sellised käsud:**  
+**Lisaks sellised käsud (kasulik jooksutada sudo abil):**  
 `lspci` - PCI-siini ja selle seadmete info  
 `lsusb` - USB-seadmete info  
 `lshw` - kogu riistvara info  
