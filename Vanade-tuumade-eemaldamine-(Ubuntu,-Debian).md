@@ -16,3 +16,30 @@ Siin võib tekitada ka näiteks skriptid ja öelda kasutajale, et kui selle käi
 **~/.skriptid/eemalda-vanad-kernelid.sh**  
 `#!/bin/sh`
 `dpkg -l 'linux-*' | sed '/^ii/!d;/'"$(uname -r | sed "s/\(.*\)-\([^0-9]\+\)/\1/")"'/d;s/^[^ ]* [^ ]* \([^ ]*\).*/\1/;/[0-9]/!d' | xargs sudo apt-get -y purge`
+
+Siis võib luua kausta ~/.local/share/applications/ järgmised tekstifailid  
+**1samm.desktop**
+`[Desktop Entry]`
+`Encoding=UTF-8`
+`Name=1.samm (vaba ruum)`
+`Categories=Utility;`
+`Exec=x-terminal-emulator -T "1.samm (vaba ruum)" -e sh ~/.skriptid/veendu-uue-kerneli-kasutuses.sh`
+`Icon=engrampa`
+`StartupNotify=false`
+`Terminal=false`
+`Type=Application`
+`Comment=1.samm vaba ruumi tekitamisel veendumaks, et töötatakse uusima tuuma pealt`
+
+**2samm.desktop**  
+`[Desktop Entry]`
+`Encoding=UTF-8`
+`Name=2.samm (vaba ruum)`
+`Categories=Utility;`
+`Exec=x-terminal-emulator -T "2.samm (vaba ruum)" -e sh ~/.skriptid/eemalda-vanad-kernelid.sh`
+`Icon=browse-webcam-effects`
+`StartupNotify=false`
+`Terminal=false`
+`Type=Application`
+`Comment=2.samm vaba ruumi tekitamisel veendumaks, et töötatakse uusima tuuma pealt`
+
+Mõni töölauakeskkond soovib, et peale -e tuleks see käsk kas siis ülakomade või jutumärkide vahel.
