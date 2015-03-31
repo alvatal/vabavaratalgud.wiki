@@ -1,4 +1,4 @@
-## Abi
+## Linuxi tugi peale talguid
 Talgulistele tuleb kindlasti öelda, et nad ei ole oma Linuxiga üksi peale talguid. Allpool viited kust saab abi.
 
 ### Tasuta abi
