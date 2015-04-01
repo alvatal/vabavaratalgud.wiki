@@ -11,3 +11,10 @@ sudo dd if=estobuntu-14.04-LXDE-DVD-i686.iso of=/dev/sdb
 ### Viited
 * https://help.ubuntu.com/community/Installation/FromUSBStick
 * http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-ubuntu
+
+## Plaadile
+
+`$ sudo apt-get install wodim`  
+`$ wodim -v -eject -tao speed=4 dev=/dev/sr0 estobuntu-14.04-LXDE-DVD-i686.iso`
+
+Muidugi võib kasutada kõikvõimalike graafilisi plaadikirjutamise rakendusi.
