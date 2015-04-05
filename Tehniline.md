@@ -1,7 +1,12 @@
+
+* [Abi peale talguid](https://github.com/alvatal/vabavaratalgud/wiki/Abi)
 * [Distro valik](https://github.com/alvatal/vabavaratalgud/wiki/DistroValik)
+* [Ülevaade riistvarast](https://github.com/alvatal/vabavaratalgud/wiki/Riistvara-info)
+* [Alglaaditava USB-pulga tegemine](https://github.com/alvatal/vabavaratalgud/wiki/Alglaaditava-USB-pulga-tegemine)
 * [Vabavaratalgute argumenteerimine](https://github.com/alvatal/vabavaratalgud/wiki/VabaVaraTalguteArgumenteerimine)
 * [Linuxi paigaldamine talgutel](https://github.com/alvatal/vabavaratalgud/wiki/LinuxiPaigaldamineTalgutel)
 * [GPT-probleem](https://github.com/alvatal/vabavaratalgud/wiki/GPT-probleem)
+* [PAE probleem](https://github.com/alvatal/vabavaratalgud/wiki/PAE)
 * [Esimene uuendamine Ubuntus](https://github.com/alvatal/vabavaratalgud/wiki/Esimene-uuendamine-Ubuntus)
 * [Vanade tuumade eemaldamine (Ubuntu, Debian)](https://github.com/alvatal/vabavaratalgud/wiki/Vanade-tuumade-eemaldamine-%28Ubuntu,-Debian%29)
 * [ID-kaarditarkvara Ubuntule ja selle sugulastele](https://github.com/alvatal/vabavaratalgud/wiki/ID-kaarditarkvara-Ubuntule-ja-selle-sugulastele)
@@ -30,3 +35,4 @@
 * [Adobe Reader (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/Adobe-Reader-%28Debiani-p%C3%B5hised-distrod%29)
 * [Numlock (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/Numlock-%28Debiani-p%C3%B5hised-distrod%29)
 * [Toitenupp](https://github.com/alvatal/vabavaratalgud/wiki/Toitenupp)
+* [Tolm](https://github.com/alvatal/vabavaratalgud/wiki/Tolm)
