@@ -10,6 +10,8 @@ Talgupäev ja vabavara kannavad samu väärtusi - annavad elurõõmu ja tugevdav
 
 Vabavaratalgud on hea võimalus ka kõigile haridus- ja teadusasutustele vabavaraga tuttavaks saada. Põhikooli informaatika ainekavas (https://www.riigiteataja.ee/aktilisa/1290/8201/4018/141m%20lisa10.pdf) on rõhutatud, et võimaluse korral tuleb koolides eelistada vabavara, mis on sõltumatu tarkvaratootjast - õpe ei tohi olla üles ehitatud üksnes ühe tarkvaratootja või platvormi kasutusele. Vabavara kasutamist on juba alustatud Tallinnas ja see projekt on jätkuvalt avatud kõigile haridusasutustele üle Eesti ja kogu Euroopas - http://alvatal.ee/edu/
 
+Talgutel kasutatavat vabavara kiirpaigaldust tutvustatakse 17.aprillil 2015 Tallinna Tehnikaülikoolis kell 11.30-13.30 toimuval 3.paralleelsessioonil HITSA konverentsi "NUTT tuleb peale" raames - http://innovatsioonikeskus.ee/et/konverents/17aprill2015
+
 Vabavara talgutele saab registreeruda lähimasse kohta aadressil http://talgud.teemeara.ee/events?keyword=vabavaratalgud
 
 Alvatali juhatus  
