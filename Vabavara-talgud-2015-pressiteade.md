@@ -12,12 +12,12 @@ Vabavaratalgud on hea võimalus ka kõigile haridus- ja teadusasutustele vabavar
 
 Vabavara talgutele saab registreeruda lähimasse kohta aadressil http://talgud.teemeara.ee/events?keyword=vabavaratalgud
 
-Alvatali juhatus
-info@alvatal.ee
-http://alvatal.ee/
+Alvatali juhatus  
+info@alvatal.ee  
+http://alvatal.ee/  
 
-Pressiteate edastas:
-Edmund Laugasson
-Alvatali juhatuse liige
-telefon: +3725280479
-e-post: edmund.laugasson@alvatal.ee
+Pressiteate edastas:  
+Edmund Laugasson  
+Alvatali juhatuse liige  
+telefon: +3725280479  
+e-post: edmund.laugasson@alvatal.ee  
