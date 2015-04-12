@@ -2,7 +2,7 @@
 
 ## Vabavaratalgud 2.mail 2015
 
-Avatud Lähtekoodiga ja Vaba Tarkvara Liit koos vabatahtlikega kutsub kõiki huvilisi Teeme Ära talgupäeval 2. mail 2015 osalema vabavaratalgutel. Talgupäeval antakse uus elu aegunud tarkvaraga arvutitele kuid mitte ainult – oodatud on kõik tasulise tarkvara kasutajad, kes soovivad tutvuda kaasaegse vabavaraga.
+Avatud Lähtekoodiga ja Vaba Tarkvara Liit koos vabatahtlikega ja Teeme Ära! talgupäeva meeskonnaga kutsub kõiki huvilisi talgupäeval, 2. mail 2015 osalema vabavaratalgutel. Talgupäeval antakse uus elu aegunud tarkvaraga arvutitele kuid mitte ainult – oodatud on kõik tasulise tarkvara kasutajad, kes soovivad tutvuda kaasaegse vabavaraga.
 
 8.aprillil 2014 lõpetas Microsoft toe MS Windows XP operatsioonisüsteemile ja MS Office 2003 kontoritarkvarale. Iga kolme aasta järel aegub järgmine MS Windows ja MS Office. Aegunud tarkvara kasutamine on ohtlik ja seda kinnitab ka Riigi Infosüsteemide Amet - https://www.ria.ee/vananenud-tarkvara-kasutamine-on-ohtlik/
 
