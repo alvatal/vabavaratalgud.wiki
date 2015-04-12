@@ -1,3 +1,5 @@
+Hea võimalus argumenteerimiseks on peatselt lõppev tugi Microsofti tootele, mida palju kasutatakse.  
+
 Microsofti toodete eluea kohta leiab infot:
 * otsing tootenime järgi - http://support.microsoft.com/lifecycle/search/
 * ülevaatlik leht http://support.microsoft.com/gp/lifeselect
