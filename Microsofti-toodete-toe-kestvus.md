@@ -1,4 +1,4 @@
-Hea võimalus argumenteerimiseks on peatselt lõppev tugi Microsofti tootele, mida palju kasutatakse.  
+Hea võimalus vabavaratalgute kui ka vabavara paigaldamise argumenteerimiseks on peatselt lõppev tugi Microsofti tootele, mida palju kasutatakse.  
 
 Microsofti toodete eluea kohta leiab infot:
 * otsing tootenime järgi - http://support.microsoft.com/lifecycle/search/
