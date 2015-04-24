@@ -3,5 +3,6 @@
  - otsing tootenime järgi - http://support.microsoft.com/lifecycle/search/
  - ülevaatlik leht http://support.microsoft.com/gp/lifeselect
  - [täpsed toodete aegumiskuupäevad](https://github.com/alvatal/vabavaratalgud/wiki/Microsofti-toodete-toe-kestvus)
+* mai 2015 lõpus lõpeb tugi ID-kaarditarkvarale, mida WinXP'le pakutakse
 * senise riistvara edasikasutamise soov - ei pea ostma uut arvutit, et tasulise MS Windowsi uusimate versioonide nõuetega toime tulla
 * kaasaegne ja turvalisem vabavara suletud omandvara asemele - sobib igal ajal kasutada sõltumata MS tarkvaratoe tõmbetuultest
