@@ -1,6 +1,6 @@
 # PRESSITEADE
 ## Vabavaratalgud 7.mail 2016
-Avatud Lähtekoodiga ja Vaba Tarkvara Liit [1] koos vabatahtlikega ja Teeme Ära! talgupäeva meeskonnaga kutsub kõiki huvilisi talgupäeval, 7. mail 2015 osalema vabavaratalgutel IT Kolledžis. Talgupäeval antakse uus elu aegunud tarkvaraga arvutitele kuid mitte ainult – oodatud on kõik tasulise tarkvara kasutajad, kes soovivad tutvuda kaasaegse vabavaraga.
+Avatud Lähtekoodiga ja Vaba Tarkvara Liit [1] koos vabatahtlikega ja Teeme Ära! talgupäeva meeskonnaga kutsub kõiki huvilisi talgupäeval, 7. mail 2015 osalema vabavaratalgutel IT Kolledžis. Talgupäeval antakse uus elu aegunud tarkvaraga arvutitele kuid mitte ainult – oodatud on kõik tasulise tarkvara kasutajad, kes soovivad tutvuda kaasaegse vabavaraga. Võimalus enne paigaldamist proovida vabavara ka kohapeal.
 
 Oled tüdinenud Windows 10-ga maadlemisest? Tule paigalda emakeelne operatsioonisüsteem IT Kolledžis vabavaratalgutel! Aegunud tarkvara kasutamine on ohtlik ja seda kinnitab ka Riigi Infosüsteemide Amet [2] [3].
 
