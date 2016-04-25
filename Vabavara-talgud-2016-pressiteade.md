@@ -17,3 +17,7 @@ Vabavara talgutele saab registreeruda lähimasse kohta aadressil http://talgud.t
 [3] Windows XP kasutajale  
 * [eesti keeles](https://www.ria.ee/ee/windowsxp-kasutajale.html)  
 * [vene keeles](https://www.ria.ee/ee/windows-xp-kasutajale-ru.html)
+
+Alvatali juhatus  
+info@alvatal.ee  
+[http://alvatal.ee/](http://alvatal.ee/)   
